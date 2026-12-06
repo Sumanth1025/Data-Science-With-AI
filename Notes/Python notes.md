@@ -1476,6 +1476,17 @@ syntax:
 
 
 
+File Handling:
+
+&#x09;dealing with creation, updation and accessing of data in file through
+
+
+
+
+
+why?
+
+To store the calculated data
 
 
 
@@ -1487,6 +1498,27 @@ syntax:
 
 
 
+Iterators:
+
+These are the object that return one element for each iteration
+
+eg: for loop
+
+anything with \_\_iter\_\_() and \_\_next\_\_() methods in it is an iterator.
+
+
+
+when you try to access beyond the values in an iterable, you get stopiteration exception
+
+
+
+
+
+
+
+Iterables:
+
+&#x09;These are the objects on which we can loop/iterate.
 
 
 
@@ -1496,11 +1528,17 @@ syntax:
 
 
 
+generators are preferred to deal with infinity sequences.
 
 
 
 
 
+
+
+Decorators:
+
+&#x09;These are used to change the functionalities of a function without changing its code.
 
 
 
