@@ -383,11 +383,17 @@ multi - variant :- to visualize the data using more than 2 columns
 
 
 
+\----------------------------------------------------------------------------------08-12-26--------------------------------------------------------------------------------------
 
 
 
+### Time Intelligence function:
 
+&#x09;it is used to retrieve the past, present, with this function called total, previous and sameperiodlastyear.
 
+&#x09;we are using the measure to calculate the data.
+
+&#x09;
 
 
 

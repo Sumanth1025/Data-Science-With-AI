@@ -1542,6 +1542,38 @@ Decorators:
 
 
 
+Multi Threading :-
+
+
+
+Process : It is a currently running program in the system.
+
+
+
+
+
+Thread : It performs tasks after tasks sequentially in a process.
+
+
+
+
+
+By default every
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
