@@ -393,7 +393,9 @@ multi - variant :- to visualize the data using more than 2 columns
 
 &#x09;we are using the measure to calculate the data.
 
-&#x09;
+
+
+
 
 
 
